@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+opencv-contrib-python
+opencv-python
+numpy
+pillow
+tensorflow
+scikit-learn
+textblob
+joblib
+python-multipart
