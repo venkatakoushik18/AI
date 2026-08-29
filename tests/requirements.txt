@@ -11,3 +11,4 @@ scikit-learn
 textblob
 joblib
 python-multipart
+pytest
